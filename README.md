@@ -96,14 +96,6 @@ El menú permite:
 - Cargar cualquier otro archivo (`.csv`, `.txt`, `.xlsx`)
 - Ingresar actividades manualmente desde consola
 
-### 3. Ejecutar las pruebas unitarias
-
-```bash
-python -m unittest discover -s tests
-```
-
----
-
 ## Ejemplo de Salida
 
 ```

@@ -1,14 +1,11 @@
-# 🖥️ Simulador de Planificación de CPU: FIFO, LIFO y Round Robin
+#  Simulador de Planificación de CPU: FIFO, LIFO y Round Robin
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)
-![License](https://img.shields.io/badge/Licencia-MIT-green)
-![Materia](https://img.shields.io/badge/Materia-Sistemas%20Operativos-orange)
 
 > Proyecto académico para la materia **Sistemas Operativos** — Implementación y comparación de tres algoritmos clásicos de planificación de procesos de CPU.
 
 ---
 
-## 📋 Descripción
+##  Descripción
 
 Este proyecto simula el comportamiento de tres algoritmos de planificación de CPU utilizando una lista de actividades (procesos) con tiempos de llegada y ráfaga configurables:
 
@@ -20,7 +17,7 @@ Este proyecto simula el comportamiento de tres algoritmos de planificación de C
 
 ---
 
-## 🎯 Objetivo
+##  Objetivo
 
 Simular y comparar el comportamiento de los tres algoritmos con una lista de actividades identificadas por nombres alfanuméricos (`A`, `B`, ..., `Z`, `A1`, `B1`, ...) donde cada una posee:
 
@@ -43,7 +40,7 @@ Además se computan los **promedios de T, E e I** para cada algoritmo y se deter
 
 ---
 
-## 🗂️ Estructura del Proyecto
+##  Estructura del Proyecto
 
 ```
 LFFFRR/
@@ -66,7 +63,7 @@ LFFFRR/
 
 ---
 
-## ✨ Características
+##  Características
 
 - Implementación de **FIFO**, **LIFO** y **Round Robin** con quantum configurable
 - Lectura de procesos desde archivos `.csv`, `.txt` o `.xlsx`
@@ -77,20 +74,6 @@ LFFFRR/
 - Exportación completa de resultados a `resultados.txt`
 - **Pruebas unitarias** automatizadas con `unittest`
 
----
-
-## Requisitos
-
-- **Python 3.8** o superior
-- No se requieren dependencias externas para uso con CSV/TXT
-
-Para soporte de archivos `.xlsx` (opcional):
-
-```bash
-pip install openpyxl
-```
-
----
 
 ## Ejecución
 
@@ -164,15 +147,3 @@ Usa una **pila (stack)**: a medida que los procesos llegan, el último en llegar
 
 ### Round Robin (RR)
 Utiliza una **cola circular** y un **quantum Q** configurable. Cada proceso recibe hasta Q unidades de tiempo por turno; si no termina, vuelve al final de la cola. Es el más justo en términos de reparto de CPU.
-
----
-
-## Autores
-
-- Proyecto desarrollado para la materia **Sistemas Operativos** — Universidad de la República (URU)
-
----
-
-## Licencia
-
-Este proyecto está bajo la licencia [MIT](https://opensource.org/licenses/MIT).
